@@ -53,7 +53,7 @@ const Låneutstyr = () => {
                         <td className="py-4 px-4 text-center text-foreground font-medium">kr 600</td>
                       </tr>
                       <tr>
-                        <td className="py-4 px-4 text-foreground">Barn under 15 år</td>
+                        <td className="py-4 px-4 text-foreground">Barn under 19 år</td>
                         <td className="py-4 px-4 text-center text-foreground font-medium">kr 0</td>
                         <td className="py-4 px-4 text-center text-foreground font-medium">kr 200</td>
                       </tr>
@@ -87,7 +87,7 @@ const Låneutstyr = () => {
                         <td className="py-4 px-4 text-center text-foreground font-medium">kr 2200</td>
                       </tr>
                       <tr>
-                        <td className="py-4 px-4 text-foreground">Barn under 15 år</td>
+                        <td className="py-4 px-4 text-foreground">Barn under 19 år</td>
                         <td className="py-4 px-4 text-center text-foreground font-medium">gratis</td>
                         <td className="py-4 px-4 text-center text-foreground font-medium">kr 700</td>
                       </tr>
